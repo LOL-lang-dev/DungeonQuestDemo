@@ -1,9 +1,4 @@
 {
-    "image1": {
-        "data": "hwQQABAAAAAAAAAAAAAAAAAAzAAAAAAAAMC7//8A7gAAwFvy/+/rAAC8JSX/7/wMAMy7VFL7JfXAXLVbJOtU9LxFUku+60XyXFRFW77rQvXMXLRLQutU9ADMuyVU+yX1AMxSVP/v/wwAwEvy/+/rAADAu/z/AO4AAADMAAAAAAAAAAAAAAAAAA==",
-        "mimeType": "image/x-mkcd-f4",
-        "displayName": "alf13"
-    },
     "*": {
         "mimeType": "image/x-mkcd-f4",
         "dataEncoding": "base64",
